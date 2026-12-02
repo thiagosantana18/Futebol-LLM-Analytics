@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Ambiente e segredos
+.env
+
+# Pesos/modelos e caches locais
+.cache/
+.cache_huggingface/
+huggingface/
+models/
+
+# SO/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Builds, relatórios e caches adicionais
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+wandb/
